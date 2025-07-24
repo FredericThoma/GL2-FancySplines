@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{c4b4f10d-5e80-c520-89f9-0a4e851baea4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Splines.Examples", "Unity.Splines.Examples.csproj", "{f5c6e4bc-3d44-2184-2129-7f55554c4e0b}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Splines.Examples.Editor", "Unity.Splines.Examples.Editor.csproj", "{4ef78fd3-985e-391a-8e3d-ae98c44ae82f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{1b8e3507-36dc-91ac-9918-e54e105ea434}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c4b4f10d-5e80-c520-89f9-0a4e851baea4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c4b4f10d-5e80-c520-89f9-0a4e851baea4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f5c6e4bc-3d44-2184-2129-7f55554c4e0b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f5c6e4bc-3d44-2184-2129-7f55554c4e0b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ef78fd3-985e-391a-8e3d-ae98c44ae82f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ef78fd3-985e-391a-8e3d-ae98c44ae82f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1b8e3507-36dc-91ac-9918-e54e105ea434}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1b8e3507-36dc-91ac-9918-e54e105ea434}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

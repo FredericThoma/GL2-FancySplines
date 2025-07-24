@@ -1,0 +1,18 @@
+public static List<ObjectF3ArrTuple> FindConversionData()
+    {
+        List<ObjectF3ArrTuple> result = new List<ObjectF3ArrTuple>();
+		
+		//Find all GameObjects that hold Spline data with their tag
+        var objects = GameObject.FindGameObjectsWithTag("Spline");
+        
+		foreach (var gameObject in objects)
+        {
+			//Get their Spline-Positions
+            var positions = gameObject.GetComponent<SomeComponentWithSplineData>().splinePositions;
+			
+			//Append a new ObjectF3ArrTuple to the result, make sure to call constructor with correct gameObject and position-array
+            result.Add(new ObjectF3ArrTuple(gameObject, positions));
+        }
+        
+        return result;
+    }
