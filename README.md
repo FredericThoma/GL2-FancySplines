@@ -1,19 +1,21 @@
-`Please edit this README to fit your project and keep it up-to-date with your concept.`
-
-`All final deliverables (code, executable game, report, trailer and poster) have to be committed, tagged as final and pushed to your GitLab repository.`
-
 # GameLab Project Repository
 
 |  General Info  | |
 | ---|---|
 | Working Title | FancySplines |
 | Final Title | FancySplines |
-| Student | Frederic Thoma, frederic.thoma@stud-mail.uni-wuerzburg.de, s364647 |
+| Student | Frederic Thoma, frederic.thoma@stud-mail.uni-wuerzburg.de |
 | Target Platform(s) | Windows` |
-| Start Date | 21.10.2019 |
 | Study Program | Games Engineering B.Sc.|
 | Engine Version | Unity 2021.3.11f1 |
 
 ### Abstract
 
-FancySplines is a UnityPackage for creating and modifying splines.
+Fancy Splines lets the users create, customize and render multiple types of
+Splines, while putting an emphasis on being performant and
+user-friendly. Basic users can choose from a set of built-in
+customization options, while the spline data structure allows
+more advanced users to additionally achieve nearly any desired
+design by writing a custom shader. By utilizing Fancy Spline’s
+conversion tool, already existing splines can be easily converted
+to a data structure that is compatible with this plugin.
